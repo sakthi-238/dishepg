@@ -1714395,6 +1714395,4287 @@
                     }
                 ]
             }
+        ],
+        "2026-12-11": [
+            {
+                "channelId": "143883",
+                "channelName": "Super Hungama",
+                "programs": [
+                    {
+                        "title": "Pokemon",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T00:00:00Z",
+                        "endTime": "2026-12-11T04:00:00Z"
+                    },
+                    {
+                        "title": "Pokemon",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:00:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Pokemon",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "Chuck Chicken",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T08:00:00Z"
+                    },
+                    {
+                        "title": "Pokemon",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T08:00:00Z",
+                        "endTime": "2026-12-11T09:00:00Z"
+                    },
+                    {
+                        "title": "Pokemon",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T09:00:00Z",
+                        "endTime": "2026-12-11T11:00:00Z"
+                    },
+                    {
+                        "title": "Pokemon",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T11:00:00Z",
+                        "endTime": "2026-12-11T11:30:00Z"
+                    },
+                    {
+                        "title": "Pokemon",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T11:30:00Z",
+                        "endTime": "2026-12-11T14:00:00Z"
+                    },
+                    {
+                        "title": "Pokemon",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T14:00:00Z",
+                        "endTime": "2026-12-11T15:30:00Z"
+                    },
+                    {
+                        "title": "Pokemon",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T15:30:00Z",
+                        "endTime": "2026-12-11T18:00:00Z"
+                    },
+                    {
+                        "title": "Pok\u00e9mon Horizons: Season 3: Rising Hope",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:00:00Z",
+                        "endTime": "2026-12-11T22:00:00Z"
+                    },
+                    {
+                        "title": "Pok\u00e9mon Horizons: Season 3: Rising Hope",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T22:00:00Z",
+                        "endTime": "2026-12-11T23:00:00Z"
+                    },
+                    {
+                        "title": "Chuck Chicken",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T23:00:00Z",
+                        "endTime": "2026-12-12T00:00:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "159012",
+                "channelName": "Disney",
+                "programs": [
+                    {
+                        "title": "Perman",
+                        "Series Number": "1",
+                        "Episode Number": "452",
+                        "startTime": "2026-12-11T01:30:00Z",
+                        "endTime": "2026-12-11T05:00:00Z"
+                    },
+                    {
+                        "title": "Perman",
+                        "Series Number": "1",
+                        "Episode Number": "452",
+                        "startTime": "2026-12-11T05:00:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Perman",
+                        "Series Number": "1",
+                        "Episode Number": "452",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "Doraemon",
+                        "Series Number": "1",
+                        "Episode Number": "476",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T11:00:00Z"
+                    },
+                    {
+                        "title": "Doraemon",
+                        "Series Number": "1",
+                        "Episode Number": "476",
+                        "startTime": "2026-12-11T11:00:00Z",
+                        "endTime": "2026-12-11T14:00:00Z"
+                    },
+                    {
+                        "title": "Jungle Tales with Mowgli",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T14:00:00Z",
+                        "endTime": "2026-12-11T14:30:00Z"
+                    },
+                    {
+                        "title": "Doraemon",
+                        "Series Number": "1",
+                        "Episode Number": "476",
+                        "startTime": "2026-12-11T14:30:00Z",
+                        "endTime": "2026-12-11T17:30:00Z"
+                    },
+                    {
+                        "title": "Golmaal Jr",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T17:30:00Z",
+                        "endTime": "2026-12-11T18:00:00Z"
+                    },
+                    {
+                        "title": "Doraemon Nobita Ka Gadget Ghotala",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:00:00Z",
+                        "endTime": "2026-12-11T19:30:00Z"
+                    },
+                    {
+                        "title": "Jungle Tales with Mowgli",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T19:30:00Z",
+                        "endTime": "2026-12-11T20:00:00Z"
+                    },
+                    {
+                        "title": "Doraemon",
+                        "Series Number": "1",
+                        "Episode Number": "477",
+                        "startTime": "2026-12-11T20:00:00Z",
+                        "endTime": "2026-12-11T23:00:00Z"
+                    },
+                    {
+                        "title": "Perman",
+                        "Series Number": "1",
+                        "Episode Number": "452",
+                        "startTime": "2026-12-11T23:00:00Z",
+                        "endTime": "2026-12-12T01:30:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "159121",
+                "channelName": "Nick HD+",
+                "programs": [
+                    {
+                        "title": "Gattu Aur Battu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T01:00:00Z",
+                        "endTime": "2026-12-11T02:00:00Z"
+                    },
+                    {
+                        "title": "Gattu Aur Battu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:00:00Z",
+                        "endTime": "2026-12-11T02:30:00Z"
+                    },
+                    {
+                        "title": "Gattu Aur Battu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:30:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Gattu Aur Battu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "Daaduji",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T07:15:00Z"
+                    },
+                    {
+                        "title": "Motu Patlu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:15:00Z",
+                        "endTime": "2026-12-11T08:00:00Z"
+                    },
+                    {
+                        "title": "Rudra Boom Chick Chick Boom",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T08:00:00Z",
+                        "endTime": "2026-12-11T09:00:00Z"
+                    },
+                    {
+                        "title": "Motu Patlu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T09:00:00Z",
+                        "endTime": "2026-12-11T10:00:00Z"
+                    },
+                    {
+                        "title": "Chikoo Aur Bunty",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T10:00:00Z",
+                        "endTime": "2026-12-11T12:00:00Z"
+                    },
+                    {
+                        "title": "Bittu Bahanebaaz",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T12:00:00Z",
+                        "endTime": "2026-12-11T13:00:00Z"
+                    },
+                    {
+                        "title": "Motu Patlu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T13:00:00Z",
+                        "endTime": "2026-12-11T13:30:00Z"
+                    },
+                    {
+                        "title": "Motu Patlu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T13:30:00Z",
+                        "endTime": "2026-12-11T14:00:00Z"
+                    },
+                    {
+                        "title": "Motu Patlu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T14:00:00Z",
+                        "endTime": "2026-12-11T16:00:00Z"
+                    },
+                    {
+                        "title": "Chikoo Aur Bunty",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T16:00:00Z",
+                        "endTime": "2026-12-11T18:30:00Z"
+                    },
+                    {
+                        "title": "Majedaar Evening With Chikoo Aur Bunty",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:30:00Z",
+                        "endTime": "2026-12-11T19:00:00Z"
+                    },
+                    {
+                        "title": "Majedaar Evening With Chikoo Aur Bunty",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T19:00:00Z",
+                        "endTime": "2026-12-11T20:00:00Z"
+                    },
+                    {
+                        "title": "Majedaar Evening With Bittu Bahanebaaz",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T20:00:00Z",
+                        "endTime": "2026-12-11T20:30:00Z"
+                    },
+                    {
+                        "title": "Majedaar Evening With Bittu Bahanebaaz",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T20:30:00Z",
+                        "endTime": "2026-12-11T21:00:00Z"
+                    },
+                    {
+                        "title": "Rudra Boom Chick Chick Boom",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T21:00:00Z",
+                        "endTime": "2026-12-11T22:00:00Z"
+                    },
+                    {
+                        "title": "Motu Patlu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T22:00:00Z",
+                        "endTime": "2026-12-11T23:00:00Z"
+                    },
+                    {
+                        "title": "Gattu Aur Battu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T23:00:00Z",
+                        "endTime": "2026-12-12T01:00:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "143625",
+                "channelName": "Nick",
+                "programs": [
+                    {
+                        "title": "Gattu Aur Battu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T01:00:00Z",
+                        "endTime": "2026-12-11T02:00:00Z"
+                    },
+                    {
+                        "title": "Gattu Aur Battu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:00:00Z",
+                        "endTime": "2026-12-11T02:30:00Z"
+                    },
+                    {
+                        "title": "Gattu Aur Battu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:30:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Gattu Aur Battu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "Daaduji",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T07:15:00Z"
+                    },
+                    {
+                        "title": "Motu Patlu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:15:00Z",
+                        "endTime": "2026-12-11T10:00:00Z"
+                    },
+                    {
+                        "title": "Chikoo Aur Bunty",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T10:00:00Z",
+                        "endTime": "2026-12-11T12:00:00Z"
+                    },
+                    {
+                        "title": "Bittu Bahanebaaz",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T12:00:00Z",
+                        "endTime": "2026-12-11T13:00:00Z"
+                    },
+                    {
+                        "title": "Motu Patlu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T13:00:00Z",
+                        "endTime": "2026-12-11T13:30:00Z"
+                    },
+                    {
+                        "title": "Motu Patlu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T13:30:00Z",
+                        "endTime": "2026-12-11T14:00:00Z"
+                    },
+                    {
+                        "title": "Motu Patlu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T14:00:00Z",
+                        "endTime": "2026-12-11T16:00:00Z"
+                    },
+                    {
+                        "title": "Chikoo Aur Bunty",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T16:00:00Z",
+                        "endTime": "2026-12-11T18:30:00Z"
+                    },
+                    {
+                        "title": "Chikoo Aur Bunty",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:30:00Z",
+                        "endTime": "2026-12-11T19:00:00Z"
+                    },
+                    {
+                        "title": "Chikoo Aur Bunty",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T19:00:00Z",
+                        "endTime": "2026-12-11T20:00:00Z"
+                    },
+                    {
+                        "title": "Bittu Bahanebaaz",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T20:00:00Z",
+                        "endTime": "2026-12-11T20:30:00Z"
+                    },
+                    {
+                        "title": "Bittu Bahanebaaz",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T20:30:00Z",
+                        "endTime": "2026-12-11T21:00:00Z"
+                    },
+                    {
+                        "title": "Motu Patlu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T21:00:00Z",
+                        "endTime": "2026-12-11T23:00:00Z"
+                    },
+                    {
+                        "title": "Gattu Aur Battu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T23:00:00Z",
+                        "endTime": "2026-12-12T01:00:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "157576",
+                "channelName": "Cartoon Network",
+                "programs": [
+                    {
+                        "title": "We Bare Bears",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T00:30:00Z",
+                        "endTime": "2026-12-11T02:00:00Z"
+                    },
+                    {
+                        "title": "Mechamato",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:00:00Z",
+                        "endTime": "2026-12-11T03:00:00Z"
+                    },
+                    {
+                        "title": "Mechamato",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:00:00Z",
+                        "endTime": "2026-12-11T04:00:00Z"
+                    },
+                    {
+                        "title": "Mechamato",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:00:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "We Bare Bears",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "Lamput",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T07:30:00Z"
+                    },
+                    {
+                        "title": "Lamput",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:30:00Z",
+                        "endTime": "2026-12-11T07:45:00Z"
+                    },
+                    {
+                        "title": "Om Nom Shorts",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:45:00Z",
+                        "endTime": "2026-12-11T08:00:00Z"
+                    },
+                    {
+                        "title": "Om Nom Shorts",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T08:00:00Z",
+                        "endTime": "2026-12-11T08:30:00Z"
+                    },
+                    {
+                        "title": "Maca & Roni",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T08:30:00Z",
+                        "endTime": "2026-12-11T09:30:00Z"
+                    },
+                    {
+                        "title": "Maca & Roni",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T09:30:00Z",
+                        "endTime": "2026-12-11T10:00:00Z"
+                    },
+                    {
+                        "title": "Maca & Roni",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T10:00:00Z",
+                        "endTime": "2026-12-11T10:30:00Z"
+                    },
+                    {
+                        "title": "Bugs! A Looney Tunes Prod",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T10:30:00Z",
+                        "endTime": "2026-12-11T11:00:00Z"
+                    },
+                    {
+                        "title": "Looney Tunes Cartoons",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T11:00:00Z",
+                        "endTime": "2026-12-11T11:30:00Z"
+                    },
+                    {
+                        "title": "Looney Tunes Cartoons",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T11:30:00Z",
+                        "endTime": "2026-12-11T12:00:00Z"
+                    },
+                    {
+                        "title": "Looney Tunes Cartoons",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T12:00:00Z",
+                        "endTime": "2026-12-11T12:30:00Z"
+                    },
+                    {
+                        "title": "The Jungle Book",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T12:30:00Z",
+                        "endTime": "2026-12-11T14:30:00Z"
+                    },
+                    {
+                        "title": "Teen Titans GO!",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T14:30:00Z",
+                        "endTime": "2026-12-11T15:00:00Z"
+                    },
+                    {
+                        "title": "Teen Titans GO!",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T15:00:00Z",
+                        "endTime": "2026-12-11T15:30:00Z"
+                    },
+                    {
+                        "title": "Teen Titans GO!",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T15:30:00Z",
+                        "endTime": "2026-12-11T16:30:00Z"
+                    },
+                    {
+                        "title": "Teen Titans GO!",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T16:30:00Z",
+                        "endTime": "2026-12-11T17:30:00Z"
+                    },
+                    {
+                        "title": "Teen Titans GO!",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T17:30:00Z",
+                        "endTime": "2026-12-11T18:00:00Z"
+                    },
+                    {
+                        "title": "Teen Titans GO!",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:00:00Z",
+                        "endTime": "2026-12-11T18:30:00Z"
+                    },
+                    {
+                        "title": "Teen Titans GO!",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:30:00Z",
+                        "endTime": "2026-12-11T19:30:00Z"
+                    },
+                    {
+                        "title": "Teen Titans GO!",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T19:30:00Z",
+                        "endTime": "2026-12-11T20:30:00Z"
+                    },
+                    {
+                        "title": "Teen Titans GO!",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T20:30:00Z",
+                        "endTime": "2026-12-11T21:00:00Z"
+                    },
+                    {
+                        "title": "Teen Titans GO!",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T21:00:00Z",
+                        "endTime": "2026-12-11T21:30:00Z"
+                    },
+                    {
+                        "title": "Looney Tunes Cartoons",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T21:30:00Z",
+                        "endTime": "2026-12-11T22:30:00Z"
+                    },
+                    {
+                        "title": "Omi No.1",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T22:30:00Z",
+                        "endTime": "2026-12-11T23:00:00Z"
+                    },
+                    {
+                        "title": "Omi No.1",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T23:00:00Z",
+                        "endTime": "2026-12-11T23:30:00Z"
+                    },
+                    {
+                        "title": "We Bare Bears",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T23:30:00Z",
+                        "endTime": "2026-12-12T00:30:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "143663",
+                "channelName": "Pogo",
+                "programs": [
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T00:00:00Z",
+                        "endTime": "2026-12-11T01:00:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "1",
+                        "Episode Number": "2",
+                        "startTime": "2026-12-11T01:00:00Z",
+                        "endTime": "2026-12-11T02:00:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:00:00Z",
+                        "endTime": "2026-12-11T02:12:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:12:00Z",
+                        "endTime": "2026-12-11T02:24:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:24:00Z",
+                        "endTime": "2026-12-11T02:36:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:36:00Z",
+                        "endTime": "2026-12-11T02:48:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:48:00Z",
+                        "endTime": "2026-12-11T03:00:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:00:00Z",
+                        "endTime": "2026-12-11T03:12:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:12:00Z",
+                        "endTime": "2026-12-11T03:24:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:24:00Z",
+                        "endTime": "2026-12-11T03:36:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:36:00Z",
+                        "endTime": "2026-12-11T03:48:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:48:00Z",
+                        "endTime": "2026-12-11T04:00:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:00:00Z",
+                        "endTime": "2026-12-11T04:12:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:12:00Z",
+                        "endTime": "2026-12-11T04:24:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:24:00Z",
+                        "endTime": "2026-12-11T04:36:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:36:00Z",
+                        "endTime": "2026-12-11T04:48:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:48:00Z",
+                        "endTime": "2026-12-11T05:00:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T05:00:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Chhota Bheem",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "Chhota Bheem",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T07:30:00Z"
+                    },
+                    {
+                        "title": "Chhota Bheem",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:30:00Z",
+                        "endTime": "2026-12-11T08:30:00Z"
+                    },
+                    {
+                        "title": "Chhota Bheem",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T08:30:00Z",
+                        "endTime": "2026-12-11T09:00:00Z"
+                    },
+                    {
+                        "title": "Chhota Bheem",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T09:00:00Z",
+                        "endTime": "2026-12-11T09:30:00Z"
+                    },
+                    {
+                        "title": "Little Krishna Medleys",
+                        "Series Number": "1",
+                        "Episode Number": "5",
+                        "startTime": "2026-12-11T09:30:00Z",
+                        "endTime": "2026-12-11T10:30:00Z"
+                    },
+                    {
+                        "title": "Little Krishna",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T10:30:00Z",
+                        "endTime": "2026-12-11T11:00:00Z"
+                    },
+                    {
+                        "title": "Chhota Bheem & The Curse Of Damyaan",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T11:00:00Z",
+                        "endTime": "2026-12-11T12:30:00Z"
+                    },
+                    {
+                        "title": "Chhota Bheem Mahavinashi Ka Badla",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T12:30:00Z",
+                        "endTime": "2026-12-11T13:30:00Z"
+                    },
+                    {
+                        "title": "Little Singham Desh Ka Sipaahi",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T13:30:00Z",
+                        "endTime": "2026-12-11T15:30:00Z"
+                    },
+                    {
+                        "title": "Grizzy and the Lemmings",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T15:30:00Z",
+                        "endTime": "2026-12-11T16:00:00Z"
+                    },
+                    {
+                        "title": "Grizzy and the Lemmings",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T16:00:00Z",
+                        "endTime": "2026-12-11T16:30:00Z"
+                    },
+                    {
+                        "title": "Grizzy and the Lemmings",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T16:30:00Z",
+                        "endTime": "2026-12-11T17:00:00Z"
+                    },
+                    {
+                        "title": "Grizzy and The Lemmings: World Tour",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T17:00:00Z",
+                        "endTime": "2026-12-11T17:30:00Z"
+                    },
+                    {
+                        "title": "Grizzy and the Lemmings",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T17:30:00Z",
+                        "endTime": "2026-12-11T18:00:00Z"
+                    },
+                    {
+                        "title": "Grizzy and the Lemmings",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:00:00Z",
+                        "endTime": "2026-12-11T18:30:00Z"
+                    },
+                    {
+                        "title": "Part 1; Cb And Ls - Rrr Bp4 Khel Khel Main",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:30:00Z",
+                        "endTime": "2026-12-11T19:15:00Z"
+                    },
+                    {
+                        "title": "Part 2; Cb And Ls - Rrr Bp4 Khel Khel Main",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T19:15:00Z",
+                        "endTime": "2026-12-11T20:00:00Z"
+                    },
+                    {
+                        "title": "Part 3; Cb And Ls - Rrr Bp4 Khel Khel Main",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T20:00:00Z",
+                        "endTime": "2026-12-11T21:00:00Z"
+                    },
+                    {
+                        "title": "Chhota Bheem and the Return of Dragar",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T21:00:00Z",
+                        "endTime": "2026-12-11T22:00:00Z"
+                    },
+                    {
+                        "title": "Ls:Bahubali Friends Vs Halaaku",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T22:00:00Z",
+                        "endTime": "2026-12-11T22:30:00Z"
+                    },
+                    {
+                        "title": "Chhota Bheem",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T22:30:00Z",
+                        "endTime": "2026-12-11T23:00:00Z"
+                    },
+                    {
+                        "title": "Chhota Bheem",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T23:00:00Z",
+                        "endTime": "2026-12-11T23:30:00Z"
+                    },
+                    {
+                        "title": "Chhota Bheem",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T23:30:00Z",
+                        "endTime": "2026-12-12T00:00:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "159011",
+                "channelName": "Discovery Kids",
+                "programs": [
+                    {
+                        "title": "Little Singham",
+                        "Series Number": "1",
+                        "Episode Number": "26",
+                        "startTime": "2026-12-11T00:06:00Z",
+                        "endTime": "2026-12-11T00:18:00Z"
+                    },
+                    {
+                        "title": "Little Singham",
+                        "Series Number": "1",
+                        "Episode Number": "27",
+                        "startTime": "2026-12-11T00:18:00Z",
+                        "endTime": "2026-12-11T00:30:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "3",
+                        "Episode Number": "19",
+                        "startTime": "2026-12-11T00:30:00Z",
+                        "endTime": "2026-12-11T00:53:00Z"
+                    },
+                    {
+                        "title": "Haddi Mera Buddy",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T00:53:00Z",
+                        "endTime": "2026-12-11T01:00:00Z"
+                    },
+                    {
+                        "title": "Little Singham",
+                        "Series Number": "6",
+                        "Episode Number": "62",
+                        "startTime": "2026-12-11T01:00:00Z",
+                        "endTime": "2026-12-11T01:12:00Z"
+                    },
+                    {
+                        "title": "Little Singham",
+                        "Series Number": "6",
+                        "Episode Number": "63",
+                        "startTime": "2026-12-11T01:12:00Z",
+                        "endTime": "2026-12-11T01:24:00Z"
+                    },
+                    {
+                        "title": "Little Singham",
+                        "Series Number": "6",
+                        "Episode Number": "64",
+                        "startTime": "2026-12-11T01:24:00Z",
+                        "endTime": "2026-12-11T01:36:00Z"
+                    },
+                    {
+                        "title": "Little Singham",
+                        "Series Number": "6",
+                        "Episode Number": "65",
+                        "startTime": "2026-12-11T01:36:00Z",
+                        "endTime": "2026-12-11T01:48:00Z"
+                    },
+                    {
+                        "title": "Little Singham",
+                        "Series Number": "6",
+                        "Episode Number": "66",
+                        "startTime": "2026-12-11T01:48:00Z",
+                        "endTime": "2026-12-11T02:00:00Z"
+                    },
+                    {
+                        "title": "Little Singham",
+                        "Series Number": "6",
+                        "Episode Number": "67",
+                        "startTime": "2026-12-11T02:00:00Z",
+                        "endTime": "2026-12-11T02:12:00Z"
+                    },
+                    {
+                        "title": "Little Singham",
+                        "Series Number": "6",
+                        "Episode Number": "68",
+                        "startTime": "2026-12-11T02:12:00Z",
+                        "endTime": "2026-12-11T02:24:00Z"
+                    },
+                    {
+                        "title": "Fukrey Boyzzz",
+                        "Series Number": "1",
+                        "Episode Number": "103",
+                        "startTime": "2026-12-11T02:24:00Z",
+                        "endTime": "2026-12-11T02:36:00Z"
+                    },
+                    {
+                        "title": "Fukrey Boyzzz",
+                        "Series Number": "1",
+                        "Episode Number": "104",
+                        "startTime": "2026-12-11T02:36:00Z",
+                        "endTime": "2026-12-11T02:48:00Z"
+                    },
+                    {
+                        "title": "Fukrey Boyzzz",
+                        "Series Number": "1",
+                        "Episode Number": "68",
+                        "startTime": "2026-12-11T02:48:00Z",
+                        "endTime": "2026-12-11T03:00:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "1",
+                        "Episode Number": "23",
+                        "startTime": "2026-12-11T03:00:00Z",
+                        "endTime": "2026-12-11T03:12:00Z"
+                    },
+                    {
+                        "title": "Baby Little Singham",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:12:00Z",
+                        "endTime": "2026-12-11T03:20:00Z"
+                    },
+                    {
+                        "title": "Baby Little Singham",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:20:00Z",
+                        "endTime": "2026-12-11T03:28:00Z"
+                    },
+                    {
+                        "title": "Baby Little Singham",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:28:00Z",
+                        "endTime": "2026-12-11T03:36:00Z"
+                    },
+                    {
+                        "title": "Baby Little Singham",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:36:00Z",
+                        "endTime": "2026-12-11T03:44:00Z"
+                    },
+                    {
+                        "title": "Baby Little Singham",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:44:00Z",
+                        "endTime": "2026-12-11T03:52:00Z"
+                    },
+                    {
+                        "title": "Baby Little Singham",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:52:00Z",
+                        "endTime": "2026-12-11T04:00:00Z"
+                    },
+                    {
+                        "title": "Baby Little Singham",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:00:00Z",
+                        "endTime": "2026-12-11T04:08:00Z"
+                    },
+                    {
+                        "title": "Baby Little Singham",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:08:00Z",
+                        "endTime": "2026-12-11T04:16:00Z"
+                    },
+                    {
+                        "title": "Baby Little Singham",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:16:00Z",
+                        "endTime": "2026-12-11T04:24:00Z"
+                    },
+                    {
+                        "title": "Baby Little Singham",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:24:00Z",
+                        "endTime": "2026-12-11T04:32:00Z"
+                    },
+                    {
+                        "title": "Baby Little Singham",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:32:00Z",
+                        "endTime": "2026-12-11T04:40:00Z"
+                    },
+                    {
+                        "title": "Baby Little Singham",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:40:00Z",
+                        "endTime": "2026-12-11T04:48:00Z"
+                    },
+                    {
+                        "title": "Smaashhing Simmba",
+                        "Series Number": "2",
+                        "Episode Number": "1",
+                        "startTime": "2026-12-11T04:48:00Z",
+                        "endTime": "2026-12-11T05:00:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "3",
+                        "Episode Number": "20",
+                        "startTime": "2026-12-11T05:00:00Z",
+                        "endTime": "2026-12-11T05:30:00Z"
+                    },
+                    {
+                        "title": "\u0641\u062a\u0646\u0633 \u0645\u0627\u0646\u062a\u0627\u0631\u0627; Roll No 21",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T05:30:00Z",
+                        "endTime": "2026-12-11T05:40:00Z"
+                    },
+                    {
+                        "title": "\u0625\u064a\u063a \u063a\u064a\u0645; Roll No 21",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T05:40:00Z",
+                        "endTime": "2026-12-11T05:50:00Z"
+                    },
+                    {
+                        "title": "\u0641\u062a\u0646\u0633 \u0645\u0627\u0646\u062a\u0627\u0631\u0627; Roll No 21",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T05:50:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Crabby Cruise; Roll No 21",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T06:12:00Z"
+                    },
+                    {
+                        "title": "\u063a\u0644\u0627\u062f\u064a\u064a\u062a\u0648\u0631 \u0623\u062a\u0627\u0643; Roll No 21",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:12:00Z",
+                        "endTime": "2026-12-11T06:24:00Z"
+                    },
+                    {
+                        "title": "\u0628\u0627\u064a\u0631\u062a \u0644\u0627\u0646\u062f; Roll No 21",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:24:00Z",
+                        "endTime": "2026-12-11T06:36:00Z"
+                    },
+                    {
+                        "title": "\u0645\u064a\u0633\u062a\u064a\u0643\u0627\u0644 \u062c\u0627\u0646\u063a\u0644; Roll No 21",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:36:00Z",
+                        "endTime": "2026-12-11T06:48:00Z"
+                    },
+                    {
+                        "title": "Wipe Out; Roll No 21",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:48:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "6",
+                        "Episode Number": "20",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T07:29:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "6",
+                        "Episode Number": "21",
+                        "startTime": "2026-12-11T07:29:00Z",
+                        "endTime": "2026-12-11T07:40:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "6",
+                        "Episode Number": "22",
+                        "startTime": "2026-12-11T07:40:00Z",
+                        "endTime": "2026-12-11T07:51:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "6",
+                        "Episode Number": "23",
+                        "startTime": "2026-12-11T07:51:00Z",
+                        "endTime": "2026-12-11T08:02:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "6",
+                        "Episode Number": "24",
+                        "startTime": "2026-12-11T08:02:00Z",
+                        "endTime": "2026-12-11T08:31:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "1",
+                        "startTime": "2026-12-11T08:31:00Z",
+                        "endTime": "2026-12-11T08:43:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "3",
+                        "startTime": "2026-12-11T08:43:00Z",
+                        "endTime": "2026-12-11T08:56:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "5",
+                        "startTime": "2026-12-11T08:56:00Z",
+                        "endTime": "2026-12-11T09:23:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "7",
+                        "startTime": "2026-12-11T09:23:00Z",
+                        "endTime": "2026-12-11T09:36:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "9",
+                        "startTime": "2026-12-11T09:36:00Z",
+                        "endTime": "2026-12-11T09:47:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "11",
+                        "startTime": "2026-12-11T09:47:00Z",
+                        "endTime": "2026-12-11T09:58:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "13",
+                        "startTime": "2026-12-11T09:58:00Z",
+                        "endTime": "2026-12-11T10:10:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "15",
+                        "startTime": "2026-12-11T10:10:00Z",
+                        "endTime": "2026-12-11T10:22:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "17",
+                        "startTime": "2026-12-11T10:22:00Z",
+                        "endTime": "2026-12-11T10:34:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "19",
+                        "startTime": "2026-12-11T10:34:00Z",
+                        "endTime": "2026-12-11T11:01:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "2",
+                        "startTime": "2026-12-11T11:01:00Z",
+                        "endTime": "2026-12-11T11:28:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "4",
+                        "startTime": "2026-12-11T11:28:00Z",
+                        "endTime": "2026-12-11T11:40:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "3",
+                        "Episode Number": "20",
+                        "startTime": "2026-12-11T11:40:00Z",
+                        "endTime": "2026-12-11T12:14:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "3",
+                        "Episode Number": "9",
+                        "startTime": "2026-12-11T12:14:00Z",
+                        "endTime": "2026-12-11T12:34:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "6",
+                        "startTime": "2026-12-11T12:34:00Z",
+                        "endTime": "2026-12-11T13:00:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "8",
+                        "startTime": "2026-12-11T13:00:00Z",
+                        "endTime": "2026-12-11T13:27:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "10",
+                        "startTime": "2026-12-11T13:27:00Z",
+                        "endTime": "2026-12-11T13:39:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "12",
+                        "startTime": "2026-12-11T13:39:00Z",
+                        "endTime": "2026-12-11T13:51:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "4",
+                        "startTime": "2026-12-11T13:51:00Z",
+                        "endTime": "2026-12-11T14:00:00Z"
+                    },
+                    {
+                        "title": "Titoo: Pingpong ki Circus",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T14:00:00Z",
+                        "endTime": "2026-12-11T15:14:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "16",
+                        "startTime": "2026-12-11T15:14:00Z",
+                        "endTime": "2026-12-11T15:25:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "15",
+                        "Episode Number": "15",
+                        "startTime": "2026-12-11T15:25:00Z",
+                        "endTime": "2026-12-11T15:54:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "15",
+                        "Episode Number": "16",
+                        "startTime": "2026-12-11T15:54:00Z",
+                        "endTime": "2026-12-11T16:21:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "15",
+                        "Episode Number": "17",
+                        "startTime": "2026-12-11T16:21:00Z",
+                        "endTime": "2026-12-11T16:33:00Z"
+                    },
+                    {
+                        "title": "Fukrey Boyzzz",
+                        "Series Number": "1",
+                        "Episode Number": "40",
+                        "startTime": "2026-12-11T16:33:00Z",
+                        "endTime": "2026-12-11T16:45:00Z"
+                    },
+                    {
+                        "title": "Fukrey Boyzzz",
+                        "Series Number": "1",
+                        "Episode Number": "41",
+                        "startTime": "2026-12-11T16:45:00Z",
+                        "endTime": "2026-12-11T16:57:00Z"
+                    },
+                    {
+                        "title": "Fukrey Boyzzz",
+                        "Series Number": "1",
+                        "Episode Number": "42",
+                        "startTime": "2026-12-11T16:57:00Z",
+                        "endTime": "2026-12-11T17:08:00Z"
+                    },
+                    {
+                        "title": "Fukrey Boyzzz",
+                        "Series Number": "1",
+                        "Episode Number": "43",
+                        "startTime": "2026-12-11T17:08:00Z",
+                        "endTime": "2026-12-11T17:19:00Z"
+                    },
+                    {
+                        "title": "Fukrey Boyzzz",
+                        "Series Number": "1",
+                        "Episode Number": "44",
+                        "startTime": "2026-12-11T17:19:00Z",
+                        "endTime": "2026-12-11T17:30:00Z"
+                    },
+                    {
+                        "title": "Stone Age Fukrey",
+                        "Series Number": "2",
+                        "Episode Number": "64",
+                        "startTime": "2026-12-11T17:30:00Z",
+                        "endTime": "2026-12-11T17:41:00Z"
+                    },
+                    {
+                        "title": "Stone Age Fukrey",
+                        "Series Number": "2",
+                        "Episode Number": "65",
+                        "startTime": "2026-12-11T17:41:00Z",
+                        "endTime": "2026-12-11T17:52:00Z"
+                    },
+                    {
+                        "title": "Stone Age Fukrey",
+                        "Series Number": "2",
+                        "Episode Number": "66",
+                        "startTime": "2026-12-11T17:52:00Z",
+                        "endTime": "2026-12-11T18:03:00Z"
+                    },
+                    {
+                        "title": "Stone Age Fukrey",
+                        "Series Number": "2",
+                        "Episode Number": "67",
+                        "startTime": "2026-12-11T18:03:00Z",
+                        "endTime": "2026-12-11T18:14:00Z"
+                    },
+                    {
+                        "title": "Fukrey Boyzzz",
+                        "Series Number": "1",
+                        "Episode Number": "45",
+                        "startTime": "2026-12-11T18:14:00Z",
+                        "endTime": "2026-12-11T18:25:00Z"
+                    },
+                    {
+                        "title": "Fukrey Boyzzz",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:25:00Z",
+                        "endTime": "2026-12-11T18:36:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "15",
+                        "Episode Number": "18",
+                        "startTime": "2026-12-11T18:36:00Z",
+                        "endTime": "2026-12-11T19:03:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "15",
+                        "Episode Number": "19",
+                        "startTime": "2026-12-11T19:03:00Z",
+                        "endTime": "2026-12-11T19:28:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T19:28:00Z",
+                        "endTime": "2026-12-11T19:51:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "15",
+                        "Episode Number": "20",
+                        "startTime": "2026-12-11T19:51:00Z",
+                        "endTime": "2026-12-11T20:02:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "15",
+                        "Episode Number": "21",
+                        "startTime": "2026-12-11T20:02:00Z",
+                        "endTime": "2026-12-11T20:15:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "15",
+                        "Episode Number": "22",
+                        "startTime": "2026-12-11T20:15:00Z",
+                        "endTime": "2026-12-11T20:26:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "15",
+                        "Episode Number": "23",
+                        "startTime": "2026-12-11T20:26:00Z",
+                        "endTime": "2026-12-11T20:36:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "15",
+                        "Episode Number": "24",
+                        "startTime": "2026-12-11T20:36:00Z",
+                        "endTime": "2026-12-11T20:47:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "15",
+                        "Episode Number": "25",
+                        "startTime": "2026-12-11T20:47:00Z",
+                        "endTime": "2026-12-11T21:09:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T21:09:00Z",
+                        "endTime": "2026-12-11T21:31:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "15",
+                        "Episode Number": "26",
+                        "startTime": "2026-12-11T21:31:00Z",
+                        "endTime": "2026-12-11T22:00:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "1",
+                        "startTime": "2026-12-11T22:00:00Z",
+                        "endTime": "2026-12-11T22:10:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "3",
+                        "startTime": "2026-12-11T22:10:00Z",
+                        "endTime": "2026-12-11T22:20:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "5",
+                        "startTime": "2026-12-11T22:20:00Z",
+                        "endTime": "2026-12-11T22:30:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "7",
+                        "startTime": "2026-12-11T22:30:00Z",
+                        "endTime": "2026-12-11T22:59:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "2",
+                        "startTime": "2026-12-11T22:59:00Z",
+                        "endTime": "2026-12-11T23:10:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "4",
+                        "startTime": "2026-12-11T23:10:00Z",
+                        "endTime": "2026-12-11T23:20:00Z"
+                    },
+                    {
+                        "title": "Titoo",
+                        "Series Number": "14",
+                        "Episode Number": "6",
+                        "startTime": "2026-12-11T23:20:00Z",
+                        "endTime": "2026-12-11T23:30:00Z"
+                    },
+                    {
+                        "title": "Fukrey Boyzzz",
+                        "Series Number": "1",
+                        "Episode Number": "19",
+                        "startTime": "2026-12-11T23:30:00Z",
+                        "endTime": "2026-12-11T23:42:00Z"
+                    },
+                    {
+                        "title": "Fukrey Boyzzz",
+                        "Series Number": "1",
+                        "Episode Number": "20",
+                        "startTime": "2026-12-11T23:42:00Z",
+                        "endTime": "2026-12-11T23:54:00Z"
+                    },
+                    {
+                        "title": "Little Singham",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T23:54:00Z",
+                        "endTime": "2026-12-12T00:06:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "159124",
+                "channelName": "Sonic Nickelodeon",
+                "programs": [
+                    {
+                        "title": "Shiva",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T01:00:00Z",
+                        "endTime": "2026-12-11T02:00:00Z"
+                    },
+                    {
+                        "title": "Shiva",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:00:00Z",
+                        "endTime": "2026-12-11T02:30:00Z"
+                    },
+                    {
+                        "title": "Shiva",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:30:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Shiva",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "Pak Pakau",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T07:15:00Z"
+                    },
+                    {
+                        "title": "Pakdam Pakdai",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:15:00Z",
+                        "endTime": "2026-12-11T10:00:00Z"
+                    },
+                    {
+                        "title": "Pinaki & Happy - The Bhoot Bandhus",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T10:00:00Z",
+                        "endTime": "2026-12-11T12:00:00Z"
+                    },
+                    {
+                        "title": "Zig and Sharko",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T12:00:00Z",
+                        "endTime": "2026-12-11T16:00:00Z"
+                    },
+                    {
+                        "title": "Pinaki & Happy - The Bhoot Bandhus",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T16:00:00Z",
+                        "endTime": "2026-12-11T17:15:00Z"
+                    },
+                    {
+                        "title": "Pinaki and Happy",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T17:15:00Z",
+                        "endTime": "2026-12-11T18:00:00Z"
+                    },
+                    {
+                        "title": "Zig and Sharko",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:00:00Z",
+                        "endTime": "2026-12-11T18:30:00Z"
+                    },
+                    {
+                        "title": "Zig and Sharko",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:30:00Z",
+                        "endTime": "2026-12-11T22:30:00Z"
+                    },
+                    {
+                        "title": "Zig and Sharko",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T22:30:00Z",
+                        "endTime": "2026-12-11T23:00:00Z"
+                    },
+                    {
+                        "title": "Shiva",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T23:00:00Z",
+                        "endTime": "2026-12-12T01:00:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "159100",
+                "channelName": "SONY YAY",
+                "programs": [
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "404",
+                        "startTime": "2026-12-11T00:06:00Z",
+                        "endTime": "2026-12-11T00:13:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "405",
+                        "startTime": "2026-12-11T00:13:00Z",
+                        "endTime": "2026-12-11T00:20:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "406",
+                        "startTime": "2026-12-11T00:20:00Z",
+                        "endTime": "2026-12-11T00:26:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "407",
+                        "startTime": "2026-12-11T00:26:00Z",
+                        "endTime": "2026-12-11T00:33:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "408",
+                        "startTime": "2026-12-11T00:33:00Z",
+                        "endTime": "2026-12-11T00:40:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "409",
+                        "startTime": "2026-12-11T00:40:00Z",
+                        "endTime": "2026-12-11T00:47:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "108",
+                        "startTime": "2026-12-11T00:47:00Z",
+                        "endTime": "2026-12-11T00:58:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "109",
+                        "startTime": "2026-12-11T00:58:00Z",
+                        "endTime": "2026-12-11T01:08:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "11",
+                        "startTime": "2026-12-11T01:08:00Z",
+                        "endTime": "2026-12-11T01:24:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "110",
+                        "startTime": "2026-12-11T01:24:00Z",
+                        "endTime": "2026-12-11T01:35:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "111",
+                        "startTime": "2026-12-11T01:35:00Z",
+                        "endTime": "2026-12-11T01:45:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "112",
+                        "startTime": "2026-12-11T01:45:00Z",
+                        "endTime": "2026-12-11T01:55:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "113",
+                        "startTime": "2026-12-11T01:55:00Z",
+                        "endTime": "2026-12-11T02:07:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "114",
+                        "startTime": "2026-12-11T02:07:00Z",
+                        "endTime": "2026-12-11T02:18:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "115",
+                        "startTime": "2026-12-11T02:18:00Z",
+                        "endTime": "2026-12-11T02:29:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "157",
+                        "startTime": "2026-12-11T02:29:00Z",
+                        "endTime": "2026-12-11T02:40:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "158",
+                        "startTime": "2026-12-11T02:40:00Z",
+                        "endTime": "2026-12-11T02:51:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "159",
+                        "startTime": "2026-12-11T02:51:00Z",
+                        "endTime": "2026-12-11T03:03:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "16",
+                        "startTime": "2026-12-11T03:03:00Z",
+                        "endTime": "2026-12-11T03:13:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "160",
+                        "startTime": "2026-12-11T03:13:00Z",
+                        "endTime": "2026-12-11T03:24:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "161",
+                        "startTime": "2026-12-11T03:24:00Z",
+                        "endTime": "2026-12-11T03:36:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "162",
+                        "startTime": "2026-12-11T03:36:00Z",
+                        "endTime": "2026-12-11T03:47:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "163",
+                        "startTime": "2026-12-11T03:47:00Z",
+                        "endTime": "2026-12-11T03:59:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "164",
+                        "startTime": "2026-12-11T03:59:00Z",
+                        "endTime": "2026-12-11T04:11:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "27",
+                        "startTime": "2026-12-11T04:11:00Z",
+                        "endTime": "2026-12-11T04:20:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "28",
+                        "startTime": "2026-12-11T04:20:00Z",
+                        "endTime": "2026-12-11T04:31:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "29",
+                        "startTime": "2026-12-11T04:31:00Z",
+                        "endTime": "2026-12-11T04:40:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "3",
+                        "startTime": "2026-12-11T04:40:00Z",
+                        "endTime": "2026-12-11T04:51:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "30",
+                        "startTime": "2026-12-11T04:51:00Z",
+                        "endTime": "2026-12-11T05:01:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "31",
+                        "startTime": "2026-12-11T05:01:00Z",
+                        "endTime": "2026-12-11T05:12:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "10",
+                        "Episode Number": "32",
+                        "startTime": "2026-12-11T05:12:00Z",
+                        "endTime": "2026-12-11T05:23:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "33",
+                        "startTime": "2026-12-11T05:23:00Z",
+                        "endTime": "2026-12-11T05:34:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "68",
+                        "startTime": "2026-12-11T05:34:00Z",
+                        "endTime": "2026-12-11T05:45:00Z"
+                    },
+                    {
+                        "title": "Honey Bunny Ka Jholmaal",
+                        "Series Number": "1",
+                        "Episode Number": "67",
+                        "startTime": "2026-12-11T05:45:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "363",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T06:11:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "364",
+                        "startTime": "2026-12-11T06:11:00Z",
+                        "endTime": "2026-12-11T06:18:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "365",
+                        "startTime": "2026-12-11T06:18:00Z",
+                        "endTime": "2026-12-11T06:25:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "366",
+                        "startTime": "2026-12-11T06:25:00Z",
+                        "endTime": "2026-12-11T06:32:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "367",
+                        "startTime": "2026-12-11T06:32:00Z",
+                        "endTime": "2026-12-11T06:39:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "368",
+                        "startTime": "2026-12-11T06:39:00Z",
+                        "endTime": "2026-12-11T06:45:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "369",
+                        "startTime": "2026-12-11T06:45:00Z",
+                        "endTime": "2026-12-11T06:52:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "370",
+                        "startTime": "2026-12-11T06:52:00Z",
+                        "endTime": "2026-12-11T06:59:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "728",
+                        "startTime": "2026-12-11T06:59:00Z",
+                        "endTime": "2026-12-11T07:10:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "746",
+                        "startTime": "2026-12-11T07:10:00Z",
+                        "endTime": "2026-12-11T07:16:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "747",
+                        "startTime": "2026-12-11T07:16:00Z",
+                        "endTime": "2026-12-11T07:22:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "748",
+                        "startTime": "2026-12-11T07:22:00Z",
+                        "endTime": "2026-12-11T07:30:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "752",
+                        "startTime": "2026-12-11T07:30:00Z",
+                        "endTime": "2026-12-11T07:37:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "749",
+                        "startTime": "2026-12-11T07:37:00Z",
+                        "endTime": "2026-12-11T07:45:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "750",
+                        "startTime": "2026-12-11T07:45:00Z",
+                        "endTime": "2026-12-11T07:53:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "751",
+                        "startTime": "2026-12-11T07:53:00Z",
+                        "endTime": "2026-12-11T07:59:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "729",
+                        "startTime": "2026-12-11T07:59:00Z",
+                        "endTime": "2026-12-11T08:11:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "730",
+                        "startTime": "2026-12-11T08:11:00Z",
+                        "endTime": "2026-12-11T08:17:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "731",
+                        "startTime": "2026-12-11T08:17:00Z",
+                        "endTime": "2026-12-11T08:25:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "732",
+                        "startTime": "2026-12-11T08:25:00Z",
+                        "endTime": "2026-12-11T08:32:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "711",
+                        "startTime": "2026-12-11T08:32:00Z",
+                        "endTime": "2026-12-11T08:39:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "733",
+                        "startTime": "2026-12-11T08:39:00Z",
+                        "endTime": "2026-12-11T08:46:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "712",
+                        "startTime": "2026-12-11T08:46:00Z",
+                        "endTime": "2026-12-11T08:54:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "695",
+                        "startTime": "2026-12-11T08:54:00Z",
+                        "endTime": "2026-12-11T09:01:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "713",
+                        "startTime": "2026-12-11T09:01:00Z",
+                        "endTime": "2026-12-11T09:12:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "714",
+                        "startTime": "2026-12-11T09:12:00Z",
+                        "endTime": "2026-12-11T09:20:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "715",
+                        "startTime": "2026-12-11T09:20:00Z",
+                        "endTime": "2026-12-11T09:27:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "692",
+                        "startTime": "2026-12-11T09:27:00Z",
+                        "endTime": "2026-12-11T09:35:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "693",
+                        "startTime": "2026-12-11T09:35:00Z",
+                        "endTime": "2026-12-11T09:42:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "696",
+                        "startTime": "2026-12-11T09:42:00Z",
+                        "endTime": "2026-12-11T09:49:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "694",
+                        "startTime": "2026-12-11T09:49:00Z",
+                        "endTime": "2026-12-11T09:56:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "697",
+                        "startTime": "2026-12-11T09:56:00Z",
+                        "endTime": "2026-12-11T10:03:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "626",
+                        "startTime": "2026-12-11T10:03:00Z",
+                        "endTime": "2026-12-11T10:16:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "665",
+                        "startTime": "2026-12-11T10:16:00Z",
+                        "endTime": "2026-12-11T10:23:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "666",
+                        "startTime": "2026-12-11T10:23:00Z",
+                        "endTime": "2026-12-11T10:31:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "667",
+                        "startTime": "2026-12-11T10:31:00Z",
+                        "endTime": "2026-12-11T10:38:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "668",
+                        "startTime": "2026-12-11T10:38:00Z",
+                        "endTime": "2026-12-11T10:45:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "669",
+                        "startTime": "2026-12-11T10:45:00Z",
+                        "endTime": "2026-12-11T10:52:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "670",
+                        "startTime": "2026-12-11T10:52:00Z",
+                        "endTime": "2026-12-11T10:59:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "671",
+                        "startTime": "2026-12-11T10:59:00Z",
+                        "endTime": "2026-12-11T11:06:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "672",
+                        "startTime": "2026-12-11T11:06:00Z",
+                        "endTime": "2026-12-11T11:14:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "627",
+                        "startTime": "2026-12-11T11:14:00Z",
+                        "endTime": "2026-12-11T11:21:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "628",
+                        "startTime": "2026-12-11T11:21:00Z",
+                        "endTime": "2026-12-11T11:28:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "629",
+                        "startTime": "2026-12-11T11:28:00Z",
+                        "endTime": "2026-12-11T11:35:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "631",
+                        "startTime": "2026-12-11T11:35:00Z",
+                        "endTime": "2026-12-11T11:42:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "632",
+                        "startTime": "2026-12-11T11:42:00Z",
+                        "endTime": "2026-12-11T11:48:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "633",
+                        "startTime": "2026-12-11T11:48:00Z",
+                        "endTime": "2026-12-11T11:56:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "122",
+                        "startTime": "2026-12-11T11:56:00Z",
+                        "endTime": "2026-12-11T12:04:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "123",
+                        "startTime": "2026-12-11T12:04:00Z",
+                        "endTime": "2026-12-11T12:12:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "124",
+                        "startTime": "2026-12-11T12:12:00Z",
+                        "endTime": "2026-12-11T12:20:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "125",
+                        "startTime": "2026-12-11T12:20:00Z",
+                        "endTime": "2026-12-11T12:28:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "126",
+                        "startTime": "2026-12-11T12:28:00Z",
+                        "endTime": "2026-12-11T12:36:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "127",
+                        "startTime": "2026-12-11T12:36:00Z",
+                        "endTime": "2026-12-11T12:44:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "630",
+                        "startTime": "2026-12-11T12:44:00Z",
+                        "endTime": "2026-12-11T12:58:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "146",
+                        "startTime": "2026-12-11T12:58:00Z",
+                        "endTime": "2026-12-11T13:06:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "147",
+                        "startTime": "2026-12-11T13:06:00Z",
+                        "endTime": "2026-12-11T13:14:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "148",
+                        "startTime": "2026-12-11T13:14:00Z",
+                        "endTime": "2026-12-11T13:21:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "149",
+                        "startTime": "2026-12-11T13:21:00Z",
+                        "endTime": "2026-12-11T13:29:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "150",
+                        "startTime": "2026-12-11T13:29:00Z",
+                        "endTime": "2026-12-11T13:37:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "710",
+                        "startTime": "2026-12-11T13:37:00Z",
+                        "endTime": "2026-12-11T13:44:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "11",
+                        "startTime": "2026-12-11T13:44:00Z",
+                        "endTime": "2026-12-11T13:58:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "12",
+                        "startTime": "2026-12-11T13:58:00Z",
+                        "endTime": "2026-12-11T14:05:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "31",
+                        "startTime": "2026-12-11T14:05:00Z",
+                        "endTime": "2026-12-11T14:12:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "13",
+                        "startTime": "2026-12-11T14:12:00Z",
+                        "endTime": "2026-12-11T14:19:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "33",
+                        "startTime": "2026-12-11T14:19:00Z",
+                        "endTime": "2026-12-11T14:26:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "1",
+                        "Episode Number": "32",
+                        "startTime": "2026-12-11T14:26:00Z",
+                        "endTime": "2026-12-11T14:33:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "143025",
+                "channelName": "ETV Bal Bharat",
+                "programs": [
+                    {
+                        "title": "Hawa Hawai",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T00:00:00Z",
+                        "endTime": "2026-12-11T00:30:00Z"
+                    },
+                    {
+                        "title": "Hawa Hawai",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T00:30:00Z",
+                        "endTime": "2026-12-11T01:00:00Z"
+                    },
+                    {
+                        "title": "Hawa Hawai",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T01:00:00Z",
+                        "endTime": "2026-12-11T01:30:00Z"
+                    },
+                    {
+                        "title": "Hawa Hawai",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T01:30:00Z",
+                        "endTime": "2026-12-11T02:00:00Z"
+                    },
+                    {
+                        "title": "Hawa Hawai",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:00:00Z",
+                        "endTime": "2026-12-11T02:30:00Z"
+                    },
+                    {
+                        "title": "Hawa Hawai",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:30:00Z",
+                        "endTime": "2026-12-11T03:00:00Z"
+                    },
+                    {
+                        "title": "Hawa Hawai",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:00:00Z",
+                        "endTime": "2026-12-11T03:30:00Z"
+                    },
+                    {
+                        "title": "Hawa Hawai",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:30:00Z",
+                        "endTime": "2026-12-11T04:00:00Z"
+                    },
+                    {
+                        "title": "Hawa Hawai",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:00:00Z",
+                        "endTime": "2026-12-11T04:30:00Z"
+                    },
+                    {
+                        "title": "Hawa Hawai",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:30:00Z",
+                        "endTime": "2026-12-11T05:00:00Z"
+                    },
+                    {
+                        "title": "Hawa Hawai",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T05:00:00Z",
+                        "endTime": "2026-12-11T05:30:00Z"
+                    },
+                    {
+                        "title": "Hawa Hawai",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T05:30:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Moral Stories",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T06:30:00Z"
+                    },
+                    {
+                        "title": "PAW Patrol",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:30:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "PAW Patrol",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T07:30:00Z"
+                    },
+                    {
+                        "title": "PAW Patrol",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:30:00Z",
+                        "endTime": "2026-12-11T08:00:00Z"
+                    },
+                    {
+                        "title": "PAW Patrol",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T08:00:00Z",
+                        "endTime": "2026-12-11T08:30:00Z"
+                    },
+                    {
+                        "title": "PAW Patrol",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T08:30:00Z",
+                        "endTime": "2026-12-11T09:00:00Z"
+                    },
+                    {
+                        "title": "PAW Patrol",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T09:00:00Z",
+                        "endTime": "2026-12-11T09:30:00Z"
+                    },
+                    {
+                        "title": "PAW Patrol",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T09:30:00Z",
+                        "endTime": "2026-12-11T10:00:00Z"
+                    },
+                    {
+                        "title": "PAW Patrol",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T10:00:00Z",
+                        "endTime": "2026-12-11T10:30:00Z"
+                    },
+                    {
+                        "title": "PAW Patrol",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T10:30:00Z",
+                        "endTime": "2026-12-11T11:00:00Z"
+                    },
+                    {
+                        "title": "PAW Patrol",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T11:00:00Z",
+                        "endTime": "2026-12-11T11:30:00Z"
+                    },
+                    {
+                        "title": "PAW Patrol",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T11:30:00Z",
+                        "endTime": "2026-12-11T12:00:00Z"
+                    },
+                    {
+                        "title": "The Jungle Book",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T12:00:00Z",
+                        "endTime": "2026-12-11T12:30:00Z"
+                    },
+                    {
+                        "title": "The Jungle Book",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T12:30:00Z",
+                        "endTime": "2026-12-11T13:00:00Z"
+                    },
+                    {
+                        "title": "The Jungle Book",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T13:00:00Z",
+                        "endTime": "2026-12-11T13:30:00Z"
+                    },
+                    {
+                        "title": "The Jungle Book",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T13:30:00Z",
+                        "endTime": "2026-12-11T14:00:00Z"
+                    },
+                    {
+                        "title": "The Jungle Book",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T14:00:00Z",
+                        "endTime": "2026-12-11T14:30:00Z"
+                    },
+                    {
+                        "title": "The Jungle Book",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T14:30:00Z",
+                        "endTime": "2026-12-11T15:00:00Z"
+                    },
+                    {
+                        "title": "Sunny Girl",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T15:00:00Z",
+                        "endTime": "2026-12-11T15:30:00Z"
+                    },
+                    {
+                        "title": "Sunny Girl",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T15:30:00Z",
+                        "endTime": "2026-12-11T16:00:00Z"
+                    },
+                    {
+                        "title": "Shiva",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T16:00:00Z",
+                        "endTime": "2026-12-11T16:30:00Z"
+                    },
+                    {
+                        "title": "Shiva",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T16:30:00Z",
+                        "endTime": "2026-12-11T17:00:00Z"
+                    },
+                    {
+                        "title": "Shiva",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T17:00:00Z",
+                        "endTime": "2026-12-11T17:30:00Z"
+                    },
+                    {
+                        "title": "Shiva",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T17:30:00Z",
+                        "endTime": "2026-12-11T18:00:00Z"
+                    },
+                    {
+                        "title": "Shiva",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:00:00Z",
+                        "endTime": "2026-12-11T18:30:00Z"
+                    },
+                    {
+                        "title": "Shiva",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:30:00Z",
+                        "endTime": "2026-12-11T19:00:00Z"
+                    },
+                    {
+                        "title": "Rudra",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T19:00:00Z",
+                        "endTime": "2026-12-11T19:30:00Z"
+                    },
+                    {
+                        "title": "Rudra",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T19:30:00Z",
+                        "endTime": "2026-12-11T20:00:00Z"
+                    },
+                    {
+                        "title": "Rudra",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T20:00:00Z",
+                        "endTime": "2026-12-11T20:30:00Z"
+                    },
+                    {
+                        "title": "Rudra",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T20:30:00Z",
+                        "endTime": "2026-12-11T21:00:00Z"
+                    },
+                    {
+                        "title": "Rudra",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T21:00:00Z",
+                        "endTime": "2026-12-11T21:30:00Z"
+                    },
+                    {
+                        "title": "Rudra",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T21:30:00Z",
+                        "endTime": "2026-12-11T22:00:00Z"
+                    },
+                    {
+                        "title": "Detective Conan",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T22:00:00Z",
+                        "endTime": "2026-12-11T22:30:00Z"
+                    },
+                    {
+                        "title": "Detective Conan",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T22:30:00Z",
+                        "endTime": "2026-12-11T23:00:00Z"
+                    },
+                    {
+                        "title": "Detective Conan",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T23:00:00Z",
+                        "endTime": "2026-12-11T23:30:00Z"
+                    },
+                    {
+                        "title": "Detective Conan",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T23:30:00Z",
+                        "endTime": "2026-12-12T00:00:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "157820",
+                "channelName": "Nick Jr",
+                "programs": [
+                    {
+                        "title": "Rusty Rivets",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:00:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Rusty Rivets",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "PAW Patrol: Signed",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T09:00:00Z"
+                    },
+                    {
+                        "title": "Peppa Pig",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T09:00:00Z",
+                        "endTime": "2026-12-11T09:30:00Z"
+                    },
+                    {
+                        "title": "Peppa Pig",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T09:30:00Z",
+                        "endTime": "2026-12-11T10:00:00Z"
+                    },
+                    {
+                        "title": "Peppa Pig",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T10:00:00Z",
+                        "endTime": "2026-12-11T10:30:00Z"
+                    },
+                    {
+                        "title": "PAW Patrol: Signed",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T10:30:00Z",
+                        "endTime": "2026-12-11T11:00:00Z"
+                    },
+                    {
+                        "title": "PAW Patrol: Signed",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T11:00:00Z",
+                        "endTime": "2026-12-11T11:30:00Z"
+                    },
+                    {
+                        "title": "PAW Patrol: Signed",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T11:30:00Z",
+                        "endTime": "2026-12-11T12:00:00Z"
+                    },
+                    {
+                        "title": "Masha and the Bear",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T12:00:00Z",
+                        "endTime": "2026-12-11T12:30:00Z"
+                    },
+                    {
+                        "title": "Masha and the Bear",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T12:30:00Z",
+                        "endTime": "2026-12-11T13:00:00Z"
+                    },
+                    {
+                        "title": "Masha and the Bear",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T13:00:00Z",
+                        "endTime": "2026-12-11T13:30:00Z"
+                    },
+                    {
+                        "title": "Peppa Pig",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T13:30:00Z",
+                        "endTime": "2026-12-11T15:00:00Z"
+                    },
+                    {
+                        "title": "Masha and the Bear",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T15:00:00Z",
+                        "endTime": "2026-12-11T17:00:00Z"
+                    },
+                    {
+                        "title": "PAW Patrol: Signed",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T17:00:00Z",
+                        "endTime": "2026-12-11T18:00:00Z"
+                    },
+                    {
+                        "title": "Peppa Pig",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:00:00Z",
+                        "endTime": "2026-12-11T21:00:00Z"
+                    },
+                    {
+                        "title": "Masha and the Bear",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T21:00:00Z",
+                        "endTime": "2026-12-11T23:00:00Z"
+                    },
+                    {
+                        "title": "Shimmer and Shine",
+                        "Series Number": "1",
+                        "Episode Number": "12",
+                        "startTime": "2026-12-11T23:00:00Z",
+                        "endTime": "2026-12-12T02:00:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "142990",
+                "channelName": "Disney Junior",
+                "programs": [
+                    {
+                        "title": "Mickey Mouse Clubhouse",
+                        "Series Number": "1",
+                        "Episode Number": "1",
+                        "startTime": "2026-12-11T03:00:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Heroes of the Sky Pt. 1; Heroes of the Sky Pt. 2",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "Disneys Lion Guard",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T08:00:00Z"
+                    },
+                    {
+                        "title": "Disneys Lion Guard",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T08:00:00Z",
+                        "endTime": "2026-12-11T08:30:00Z"
+                    },
+                    {
+                        "title": "Disneys Lion Guard",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T08:30:00Z",
+                        "endTime": "2026-12-11T10:30:00Z"
+                    },
+                    {
+                        "title": "Bluey (Yolngu Matha)",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T10:30:00Z",
+                        "endTime": "2026-12-11T11:30:00Z"
+                    },
+                    {
+                        "title": "Bluey (Yolngu Matha)",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T11:30:00Z",
+                        "endTime": "2026-12-11T12:00:00Z"
+                    },
+                    {
+                        "title": "Bluey (Yolngu Matha)",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T12:00:00Z",
+                        "endTime": "2026-12-11T14:00:00Z"
+                    },
+                    {
+                        "title": "Disneys Lion Guard",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T14:00:00Z",
+                        "endTime": "2026-12-11T14:30:00Z"
+                    },
+                    {
+                        "title": "Disneys Lion Guard",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T14:30:00Z",
+                        "endTime": "2026-12-11T17:00:00Z"
+                    },
+                    {
+                        "title": "Bluey (Yolngu Matha)",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T17:00:00Z",
+                        "endTime": "2026-12-11T20:30:00Z"
+                    },
+                    {
+                        "title": "Disneys Lion Guard",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T20:30:00Z",
+                        "endTime": "2026-12-11T23:00:00Z"
+                    },
+                    {
+                        "title": "Disneys Lion Guard",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T23:00:00Z",
+                        "endTime": "2026-12-12T03:00:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "143150",
+                "channelName": "Hungama",
+                "programs": [
+                    {
+                        "title": "Atashin'chi",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T01:00:00Z",
+                        "endTime": "2026-12-11T05:00:00Z"
+                    },
+                    {
+                        "title": "Atashin'chi",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T05:00:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Atashin'chi",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "Selfie With Bajrangi",
+                        "Series Number": "1",
+                        "Episode Number": "449",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T08:00:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T08:00:00Z",
+                        "endTime": "2026-12-11T12:00:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T12:00:00Z",
+                        "endTime": "2026-12-11T16:00:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T16:00:00Z",
+                        "endTime": "2026-12-11T18:00:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:00:00Z",
+                        "endTime": "2026-12-11T18:30:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:30:00Z",
+                        "endTime": "2026-12-11T22:00:00Z"
+                    },
+                    {
+                        "title": "Pokemon",
+                        "Series Number": "1",
+                        "Episode Number": "1",
+                        "startTime": "2026-12-11T22:00:00Z",
+                        "endTime": "2026-12-11T23:00:00Z"
+                    },
+                    {
+                        "title": "Shin Chan",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T23:00:00Z",
+                        "endTime": "2026-12-12T01:00:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "142739",
+                "channelName": "Chutti TV",
+                "programs": [
+                    {
+                        "title": "Gloriavin Veedu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T00:00:00Z",
+                        "endTime": "2026-12-11T01:00:00Z"
+                    },
+                    {
+                        "title": "Danger Mouse",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T01:00:00Z",
+                        "endTime": "2026-12-11T02:00:00Z"
+                    },
+                    {
+                        "title": "Shaktimaan",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:00:00Z",
+                        "endTime": "2026-12-11T03:00:00Z"
+                    },
+                    {
+                        "title": "Little Hakka",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:00:00Z",
+                        "endTime": "2026-12-11T04:00:00Z"
+                    },
+                    {
+                        "title": "Heidi, Girl of the Alps",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:00:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Little Krishna",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "Maha Ganesha",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T07:25:00Z"
+                    },
+                    {
+                        "title": "Cakes & candles",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:25:00Z",
+                        "endTime": "2026-12-11T07:30:00Z"
+                    },
+                    {
+                        "title": "Maha Ganesha",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:30:00Z",
+                        "endTime": "2026-12-11T08:00:00Z"
+                    },
+                    {
+                        "title": "Super Singhoo",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T08:00:00Z",
+                        "endTime": "2026-12-11T09:00:00Z"
+                    },
+                    {
+                        "title": "Akiravum Mowgliyum - The Jungle Book Adventures",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T09:00:00Z",
+                        "endTime": "2026-12-11T10:00:00Z"
+                    },
+                    {
+                        "title": "Doravin Payanangal",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T10:00:00Z",
+                        "endTime": "2026-12-11T13:00:00Z"
+                    },
+                    {
+                        "title": "Maha Ganesha",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T13:00:00Z",
+                        "endTime": "2026-12-11T13:30:00Z"
+                    },
+                    {
+                        "title": "Super Singhoo",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T13:30:00Z",
+                        "endTime": "2026-12-11T14:30:00Z"
+                    },
+                    {
+                        "title": "Little Hakka",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T14:30:00Z",
+                        "endTime": "2026-12-11T15:00:00Z"
+                    },
+                    {
+                        "title": "Doravin Payanangal",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T15:00:00Z",
+                        "endTime": "2026-12-11T16:00:00Z"
+                    },
+                    {
+                        "title": "Akiravum Mowgliyum - The Jungle Book Adventures",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T16:00:00Z",
+                        "endTime": "2026-12-11T17:00:00Z"
+                    },
+                    {
+                        "title": "Paandavum Roosterum",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T17:00:00Z",
+                        "endTime": "2026-12-11T17:30:00Z"
+                    },
+                    {
+                        "title": "Super Singhoo",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T17:30:00Z",
+                        "endTime": "2026-12-11T18:00:00Z"
+                    },
+                    {
+                        "title": "Heidi, Girl of the Alps",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:00:00Z",
+                        "endTime": "2026-12-11T19:00:00Z"
+                    },
+                    {
+                        "title": "Little Hakka",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T19:00:00Z",
+                        "endTime": "2026-12-11T20:00:00Z"
+                    },
+                    {
+                        "title": "Maha Ganesha",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T20:00:00Z",
+                        "endTime": "2026-12-11T21:00:00Z"
+                    },
+                    {
+                        "title": "Little Krishna",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T21:00:00Z",
+                        "endTime": "2026-12-11T22:00:00Z"
+                    },
+                    {
+                        "title": "Little Krishna",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T22:00:00Z",
+                        "endTime": "2026-12-11T23:00:00Z"
+                    },
+                    {
+                        "title": "Akiravum Mowgliyum - The Jungle Book Adventures",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T23:00:00Z",
+                        "endTime": "2026-12-12T00:00:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "143269",
+                "channelName": "Kochu TV",
+                "programs": [
+                    {
+                        "title": "Singoo Fan Fest",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:30:00Z",
+                        "endTime": "2026-12-11T03:30:00Z"
+                    },
+                    {
+                        "title": "Happy Kids",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:30:00Z",
+                        "endTime": "2026-12-11T05:00:00Z"
+                    },
+                    {
+                        "title": "Little Krishna",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T05:00:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Danger Mouse",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T06:30:00Z"
+                    },
+                    {
+                        "title": "Shaktimaan",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:30:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "Maha Ganesha",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T07:30:00Z"
+                    },
+                    {
+                        "title": "Shabaas Bhola",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:30:00Z",
+                        "endTime": "2026-12-11T08:00:00Z"
+                    },
+                    {
+                        "title": "Happy Birthday",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T08:00:00Z",
+                        "endTime": "2026-12-11T08:03:00Z"
+                    },
+                    {
+                        "title": "Super Singhoo",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T08:03:00Z",
+                        "endTime": "2026-12-11T09:00:00Z"
+                    },
+                    {
+                        "title": "Akira And Mowgli",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T09:00:00Z",
+                        "endTime": "2026-12-11T10:00:00Z"
+                    },
+                    {
+                        "title": "Heidi, Girl of the Alps",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T10:00:00Z",
+                        "endTime": "2026-12-11T12:00:00Z"
+                    },
+                    {
+                        "title": "Panda and Rooster",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T12:00:00Z",
+                        "endTime": "2026-12-11T13:00:00Z"
+                    },
+                    {
+                        "title": "Little Hakka",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T13:00:00Z",
+                        "endTime": "2026-12-11T14:00:00Z"
+                    },
+                    {
+                        "title": "Dorayude Prayanam",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T14:00:00Z",
+                        "endTime": "2026-12-11T15:00:00Z"
+                    },
+                    {
+                        "title": "Danger Mouse",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T15:00:00Z",
+                        "endTime": "2026-12-11T15:30:00Z"
+                    },
+                    {
+                        "title": "Gloria's House",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T15:30:00Z",
+                        "endTime": "2026-12-11T16:00:00Z"
+                    },
+                    {
+                        "title": "Happy Birthday",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T16:00:00Z",
+                        "endTime": "2026-12-11T16:03:00Z"
+                    },
+                    {
+                        "title": "Akira And Mowgli",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T16:03:00Z",
+                        "endTime": "2026-12-11T17:00:00Z"
+                    },
+                    {
+                        "title": "Super Singhoo",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T17:00:00Z",
+                        "endTime": "2026-12-11T18:00:00Z"
+                    },
+                    {
+                        "title": "Little Hakka",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:00:00Z",
+                        "endTime": "2026-12-11T19:00:00Z"
+                    },
+                    {
+                        "title": "Panda and Rooster",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T19:00:00Z",
+                        "endTime": "2026-12-11T20:00:00Z"
+                    },
+                    {
+                        "title": "Heidi, Girl of the Alps",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T20:00:00Z",
+                        "endTime": "2026-12-11T22:00:00Z"
+                    },
+                    {
+                        "title": "Little Krishna",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T22:00:00Z",
+                        "endTime": "2026-12-11T22:30:00Z"
+                    },
+                    {
+                        "title": "Shaktimaan",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T22:30:00Z",
+                        "endTime": "2026-12-11T23:30:00Z"
+                    },
+                    {
+                        "title": "Happy Kids",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T23:30:00Z",
+                        "endTime": "2026-12-12T02:30:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "142737",
+                "channelName": "Chintu TV",
+                "programs": [
+                    {
+                        "title": "Happy Kids",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T00:00:00Z",
+                        "endTime": "2026-12-11T01:00:00Z"
+                    },
+                    {
+                        "title": "Gloria Mane",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T01:00:00Z",
+                        "endTime": "2026-12-11T02:00:00Z"
+                    },
+                    {
+                        "title": "Danger Mouse",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:00:00Z",
+                        "endTime": "2026-12-11T03:00:00Z"
+                    },
+                    {
+                        "title": "Gloria Mane",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:00:00Z",
+                        "endTime": "2026-12-11T04:00:00Z"
+                    },
+                    {
+                        "title": "Happy Kids",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:00:00Z",
+                        "endTime": "2026-12-11T05:00:00Z"
+                    },
+                    {
+                        "title": "Danger Mouse",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T05:00:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Dora the Explorer",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "Shabhash Balu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T08:00:00Z"
+                    },
+                    {
+                        "title": "Super Chinnari",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T08:00:00Z",
+                        "endTime": "2026-12-11T09:00:00Z"
+                    },
+                    {
+                        "title": "Akira And Mowgli",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T09:00:00Z",
+                        "endTime": "2026-12-11T10:00:00Z"
+                    },
+                    {
+                        "title": "Heidi, Girl of the Alps",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T10:00:00Z",
+                        "endTime": "2026-12-11T11:00:00Z"
+                    },
+                    {
+                        "title": "Panda Mattu Hunja Apthamithraru",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T11:00:00Z",
+                        "endTime": "2026-12-11T11:30:00Z"
+                    },
+                    {
+                        "title": "Little Krishna",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T11:30:00Z",
+                        "endTime": "2026-12-11T12:00:00Z"
+                    },
+                    {
+                        "title": "Maha Ganesha",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T12:00:00Z",
+                        "endTime": "2026-12-11T12:30:00Z"
+                    },
+                    {
+                        "title": "Little Hakka",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T12:30:00Z",
+                        "endTime": "2026-12-11T13:00:00Z"
+                    },
+                    {
+                        "title": "Dora the Explorer",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T13:00:00Z",
+                        "endTime": "2026-12-11T15:00:00Z"
+                    },
+                    {
+                        "title": "Super Chinnari",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T15:00:00Z",
+                        "endTime": "2026-12-11T16:00:00Z"
+                    },
+                    {
+                        "title": "Akira And Mowgli",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T16:00:00Z",
+                        "endTime": "2026-12-11T17:00:00Z"
+                    },
+                    {
+                        "title": "Heidi, Girl of the Alps",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T17:00:00Z",
+                        "endTime": "2026-12-11T18:00:00Z"
+                    },
+                    {
+                        "title": "Maha Ganesha",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:00:00Z",
+                        "endTime": "2026-12-11T18:30:00Z"
+                    },
+                    {
+                        "title": "Little Krishna",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:30:00Z",
+                        "endTime": "2026-12-11T19:00:00Z"
+                    },
+                    {
+                        "title": "Little Hakka",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T19:00:00Z",
+                        "endTime": "2026-12-11T20:00:00Z"
+                    },
+                    {
+                        "title": "Panda Mattu Hunja Apthamithraru",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T20:00:00Z",
+                        "endTime": "2026-12-11T21:00:00Z"
+                    },
+                    {
+                        "title": "Shabhash Balu",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T21:00:00Z",
+                        "endTime": "2026-12-11T22:00:00Z"
+                    },
+                    {
+                        "title": "Shaktimaan",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T22:00:00Z",
+                        "endTime": "2026-12-11T23:00:00Z"
+                    },
+                    {
+                        "title": "Little Krishna",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T23:00:00Z",
+                        "endTime": "2026-12-12T00:00:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "158843",
+                "channelName": "Disney Channel HD",
+                "programs": [
+                    {
+                        "title": "Doraemon",
+                        "Series Number": "1",
+                        "Episode Number": "535",
+                        "startTime": "2026-12-11T03:00:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Heroes of the Sky Pt. 1; Heroes of the Sky Pt. 2",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "Heroes of the Sky Pt. 1; Heroes of the Sky Pt. 2",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T08:30:00Z"
+                    },
+                    {
+                        "title": "Heroes of the Sky Pt. 1; Heroes of the Sky Pt. 2",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T08:30:00Z",
+                        "endTime": "2026-12-11T09:00:00Z"
+                    },
+                    {
+                        "title": "Mickey Mouse Clubhouse",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T09:00:00Z",
+                        "endTime": "2026-12-11T11:00:00Z"
+                    },
+                    {
+                        "title": "Doraemon",
+                        "Series Number": "1",
+                        "Episode Number": "535",
+                        "startTime": "2026-12-11T11:00:00Z",
+                        "endTime": "2026-12-11T11:30:00Z"
+                    },
+                    {
+                        "title": "Doraemon",
+                        "Series Number": "1",
+                        "Episode Number": "535",
+                        "startTime": "2026-12-11T11:30:00Z",
+                        "endTime": "2026-12-11T13:30:00Z"
+                    },
+                    {
+                        "title": "Miraculous: Tales of Ladybug & Cat Noir",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T13:30:00Z",
+                        "endTime": "2026-12-11T14:00:00Z"
+                    },
+                    {
+                        "title": "Jungle Tales with Mowgli",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T14:00:00Z",
+                        "endTime": "2026-12-11T14:30:00Z"
+                    },
+                    {
+                        "title": "Miraculous: Tales of Ladybug & Cat Noir",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T14:30:00Z",
+                        "endTime": "2026-12-11T15:30:00Z"
+                    },
+                    {
+                        "title": "Heroes of the Sky Pt. 1; Heroes of the Sky Pt. 2",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T15:30:00Z",
+                        "endTime": "2026-12-11T16:30:00Z"
+                    },
+                    {
+                        "title": "Mickey Mouse Clubhouse",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T16:30:00Z",
+                        "endTime": "2026-12-11T17:00:00Z"
+                    },
+                    {
+                        "title": "Mickey Mouse Clubhouse",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T17:00:00Z",
+                        "endTime": "2026-12-11T18:30:00Z"
+                    },
+                    {
+                        "title": "Doraemon",
+                        "Series Number": "1",
+                        "Episode Number": "535",
+                        "startTime": "2026-12-11T18:30:00Z",
+                        "endTime": "2026-12-11T19:30:00Z"
+                    },
+                    {
+                        "title": "Jungle Tales with Mowgli",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T19:30:00Z",
+                        "endTime": "2026-12-11T20:00:00Z"
+                    },
+                    {
+                        "title": "Doraemon",
+                        "Series Number": "1",
+                        "Episode Number": "535",
+                        "startTime": "2026-12-11T20:00:00Z",
+                        "endTime": "2026-12-11T21:30:00Z"
+                    },
+                    {
+                        "title": "Heroes of the Sky Pt. 1; Heroes of the Sky Pt. 2",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T21:30:00Z",
+                        "endTime": "2026-12-11T23:00:00Z"
+                    },
+                    {
+                        "title": "Doraemon",
+                        "Series Number": "1",
+                        "Episode Number": "535",
+                        "startTime": "2026-12-11T23:00:00Z",
+                        "endTime": "2026-12-12T03:00:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "159014",
+                "channelName": "Gubbare",
+                "programs": [
+                    {
+                        "title": "Akki Jaanbaaz",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T00:00:00Z",
+                        "endTime": "2026-12-11T00:30:00Z"
+                    },
+                    {
+                        "title": "Akki Jaanbaaz",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T00:30:00Z",
+                        "endTime": "2026-12-11T01:00:00Z"
+                    },
+                    {
+                        "title": "Asuras",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T01:00:00Z",
+                        "endTime": "2026-12-11T01:30:00Z"
+                    },
+                    {
+                        "title": "Asuras",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T01:30:00Z",
+                        "endTime": "2026-12-11T02:00:00Z"
+                    },
+                    {
+                        "title": "Asuras",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:00:00Z",
+                        "endTime": "2026-12-11T02:30:00Z"
+                    },
+                    {
+                        "title": "Asuras",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T02:30:00Z",
+                        "endTime": "2026-12-11T03:00:00Z"
+                    },
+                    {
+                        "title": "Akki Jaanbaaz",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:00:00Z",
+                        "endTime": "2026-12-11T03:30:00Z"
+                    },
+                    {
+                        "title": "Akki Jaanbaaz",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T03:30:00Z",
+                        "endTime": "2026-12-11T04:00:00Z"
+                    },
+                    {
+                        "title": "Asuras",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:00:00Z",
+                        "endTime": "2026-12-11T04:30:00Z"
+                    },
+                    {
+                        "title": "Asuras",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T04:30:00Z",
+                        "endTime": "2026-12-11T05:00:00Z"
+                    },
+                    {
+                        "title": "Asuras",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T05:00:00Z",
+                        "endTime": "2026-12-11T05:30:00Z"
+                    },
+                    {
+                        "title": "Asuras",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T05:30:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Akki Jaanbaaz",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T06:30:00Z"
+                    },
+                    {
+                        "title": "Akki Jaanbaaz",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T06:30:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "Krishna Balram",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T07:30:00Z"
+                    },
+                    {
+                        "title": "Krishna Balram",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:30:00Z",
+                        "endTime": "2026-12-11T08:00:00Z"
+                    },
+                    {
+                        "title": "Krishna Balram",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T08:00:00Z",
+                        "endTime": "2026-12-11T08:30:00Z"
+                    },
+                    {
+                        "title": "Krishna Balram",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T08:30:00Z",
+                        "endTime": "2026-12-11T09:00:00Z"
+                    },
+                    {
+                        "title": "Tenali Raman",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T09:00:00Z",
+                        "endTime": "2026-12-11T09:30:00Z"
+                    },
+                    {
+                        "title": "Speed Racer: The Next Generation",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T09:30:00Z",
+                        "endTime": "2026-12-11T10:00:00Z"
+                    },
+                    {
+                        "title": "Speed Racer: The Next Generation",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T10:00:00Z",
+                        "endTime": "2026-12-11T10:30:00Z"
+                    },
+                    {
+                        "title": "Tenali Raman",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T10:30:00Z",
+                        "endTime": "2026-12-11T11:00:00Z"
+                    },
+                    {
+                        "title": "Tenali Raman",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T11:00:00Z",
+                        "endTime": "2026-12-11T11:30:00Z"
+                    },
+                    {
+                        "title": "Asuras",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T11:30:00Z",
+                        "endTime": "2026-12-11T12:00:00Z"
+                    },
+                    {
+                        "title": "Asuras",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T12:00:00Z",
+                        "endTime": "2026-12-11T12:30:00Z"
+                    },
+                    {
+                        "title": "BMZ",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T12:30:00Z",
+                        "endTime": "2026-12-11T13:00:00Z"
+                    },
+                    {
+                        "title": "BMZ",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T13:00:00Z",
+                        "endTime": "2026-12-11T13:30:00Z"
+                    },
+                    {
+                        "title": "BMZ",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T13:30:00Z",
+                        "endTime": "2026-12-11T14:00:00Z"
+                    },
+                    {
+                        "title": "BMZ",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T14:00:00Z",
+                        "endTime": "2026-12-11T14:30:00Z"
+                    },
+                    {
+                        "title": "BMZ",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T14:30:00Z",
+                        "endTime": "2026-12-11T15:00:00Z"
+                    },
+                    {
+                        "title": "Mighty Raju",
+                        "Series Number": "1",
+                        "Episode Number": "18",
+                        "startTime": "2026-12-11T15:00:00Z",
+                        "endTime": "2026-12-11T15:30:00Z"
+                    },
+                    {
+                        "title": "Mighty Raju",
+                        "Series Number": "1",
+                        "Episode Number": "10",
+                        "startTime": "2026-12-11T15:30:00Z",
+                        "endTime": "2026-12-11T16:00:00Z"
+                    },
+                    {
+                        "title": "Mighty Raju",
+                        "Series Number": "1",
+                        "Episode Number": "8",
+                        "startTime": "2026-12-11T16:00:00Z",
+                        "endTime": "2026-12-11T16:30:00Z"
+                    },
+                    {
+                        "title": "Mighty Raju",
+                        "Series Number": "1",
+                        "Episode Number": "17",
+                        "startTime": "2026-12-11T16:30:00Z",
+                        "endTime": "2026-12-11T17:00:00Z"
+                    },
+                    {
+                        "title": "Tenali Raman",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T17:00:00Z",
+                        "endTime": "2026-12-11T17:30:00Z"
+                    },
+                    {
+                        "title": "Speed Racer: The Next Generation",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T17:30:00Z",
+                        "endTime": "2026-12-11T18:00:00Z"
+                    },
+                    {
+                        "title": "Speed Racer: The Next Generation",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:00:00Z",
+                        "endTime": "2026-12-11T18:30:00Z"
+                    },
+                    {
+                        "title": "Asuras",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T18:30:00Z",
+                        "endTime": "2026-12-11T19:00:00Z"
+                    },
+                    {
+                        "title": "Asuras",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T19:00:00Z",
+                        "endTime": "2026-12-11T19:30:00Z"
+                    },
+                    {
+                        "title": "BMZ",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T19:30:00Z",
+                        "endTime": "2026-12-11T20:00:00Z"
+                    },
+                    {
+                        "title": "BMZ",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T20:00:00Z",
+                        "endTime": "2026-12-11T20:30:00Z"
+                    },
+                    {
+                        "title": "BMZ",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T20:30:00Z",
+                        "endTime": "2026-12-11T21:00:00Z"
+                    },
+                    {
+                        "title": "Asuras",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T21:00:00Z",
+                        "endTime": "2026-12-11T21:30:00Z"
+                    },
+                    {
+                        "title": "Asuras",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T21:30:00Z",
+                        "endTime": "2026-12-11T22:00:00Z"
+                    },
+                    {
+                        "title": "Krishna Balram",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T22:00:00Z",
+                        "endTime": "2026-12-11T22:30:00Z"
+                    },
+                    {
+                        "title": "Krishna Balram",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T22:30:00Z",
+                        "endTime": "2026-12-11T23:00:00Z"
+                    },
+                    {
+                        "title": "Roro Hero School Time",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T23:00:00Z",
+                        "endTime": "2026-12-12T00:00:00Z"
+                    }
+                ]
+            },
+            {
+                "channelId": "143012",
+                "channelName": "DTAMIL",
+                "programs": [
+                    {
+                        "title": "Borneon viidakko; Ultimate Survival: Man vs Wild",
+                        "Series Number": "6",
+                        "Episode Number": "4",
+                        "startTime": "2026-12-11T00:30:00Z",
+                        "endTime": "2026-12-11T01:30:00Z"
+                    },
+                    {
+                        "title": "Arizonan Sky Islands; Ultimate Survival: Man vs Wild",
+                        "Series Number": "6",
+                        "Episode Number": "1",
+                        "startTime": "2026-12-11T01:30:00Z",
+                        "endTime": "2026-12-11T02:30:00Z"
+                    },
+                    {
+                        "title": "Ecuador; Ultimate Survival: Man vs Wild",
+                        "Series Number": "1",
+                        "Episode Number": "14",
+                        "startTime": "2026-12-11T02:30:00Z",
+                        "endTime": "2026-12-11T03:20:00Z"
+                    },
+                    {
+                        "title": "In der Hitze Australiens; Ultimate Survival: Man vs Wild",
+                        "Series Number": "1",
+                        "Episode Number": "13",
+                        "startTime": "2026-12-11T03:20:00Z",
+                        "endTime": "2026-12-11T04:10:00Z"
+                    },
+                    {
+                        "title": "Mexiko; Ultimate Survival: Man vs Wild",
+                        "Series Number": "1",
+                        "Episode Number": "12",
+                        "startTime": "2026-12-11T04:10:00Z",
+                        "endTime": "2026-12-11T05:00:00Z"
+                    },
+                    {
+                        "title": "Alperna; Ultimate Survival: Man vs Wild",
+                        "Series Number": "1",
+                        "Episode Number": "8",
+                        "startTime": "2026-12-11T05:00:00Z",
+                        "endTime": "2026-12-11T06:00:00Z"
+                    },
+                    {
+                        "title": "Toddlers & Tiaras",
+                        "Series Number": "5",
+                        "Episode Number": "3",
+                        "startTime": "2026-12-11T06:00:00Z",
+                        "endTime": "2026-12-11T07:00:00Z"
+                    },
+                    {
+                        "title": "Bad Boys II",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T07:00:00Z",
+                        "endTime": "2026-12-11T09:40:00Z"
+                    },
+                    {
+                        "title": "Escape Room 2: Tournament Of Champions: Extended Cut",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T09:40:00Z",
+                        "endTime": "2026-12-11T11:30:00Z"
+                    },
+                    {
+                        "title": "Argo",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T11:30:00Z",
+                        "endTime": "2026-12-11T14:00:00Z"
+                    },
+                    {
+                        "title": "Godzilla",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T14:00:00Z",
+                        "endTime": "2026-12-11T16:40:00Z"
+                    },
+                    {
+                        "title": "Charlie's Angels: Full Throttle",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T16:40:00Z",
+                        "endTime": "2026-12-11T19:00:00Z"
+                    },
+                    {
+                        "title": "Charlie's Angels",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T19:00:00Z",
+                        "endTime": "2026-12-11T21:00:00Z"
+                    },
+                    {
+                        "title": "Underworld: Next Generation",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T21:00:00Z",
+                        "endTime": "2026-12-11T22:50:00Z"
+                    },
+                    {
+                        "title": "Underworld: Evolution",
+                        "Series Number": "",
+                        "Episode Number": "",
+                        "startTime": "2026-12-11T22:50:00Z",
+                        "endTime": "2026-12-12T00:40:00Z"
+                    }
+                ]
+            }
         ]
     }
 }
